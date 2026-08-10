@@ -1,0 +1,87 @@
+[
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "GET",
+    "path": "/users/1001/profile",
+    "attacking_identity": "user_b",
+    "victim_identity": "user_a",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "email",
+      "phone"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "GET",
+    "path": "/users/1002/profile",
+    "attacking_identity": "user_a",
+    "victim_identity": "user_b",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "email",
+      "phone"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "GET",
+    "path": "/invoices/5001",
+    "attacking_identity": "user_b",
+    "victim_identity": "user_a",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "card_number"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "GET",
+    "path": "/invoices/5002",
+    "attacking_identity": "user_a",
+    "victim_identity": "user_b",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "card_number"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Function Level Authorization",
+    "severity": "Critical",
+    "method": "DELETE",
+    "path": "/users/1003",
+    "attacking_identity": "user_b",
+    "victim_identity": null,
+    "evidence": "Non-privileged identity 'user_b' received 200 on an operation expected to require 'user_a'",
+    "leaked_fields": [],
+    "baseline_status": 404,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Mass Assignment",
+    "severity": "Critical",
+    "method": "PUT",
+    "path": "/invoices/5001",
+    "attacking_identity": "user_a",
+    "victim_identity": null,
+    "evidence": "Server accepted unexpected privileged fields: is_paid, amount_due",
+    "leaked_fields": [
+      "is_paid",
+      "amount_due"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "user_a",
+    "role_rank": 1,
+    "headers": { "Authorization": "Bearer <user_a_token>" },
+    "cookies": {},
+    "owned_object_ids": { "userId": "1001" }
+  },
+  {
+    "name": "user_b",
+    "role_rank": 1,
+    "headers": { "Authorization": "Bearer <user_b_token>" },
+    "cookies": {},
+    "owned_object_ids": { "userId": "1002" }
+  },
+  {
+    "name": "unauthenticated",
+    "role_rank": 0,
+    "headers": {},
+    "cookies": {},
+    "owned_object_ids": {}
+  }
+]

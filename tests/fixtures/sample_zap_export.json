@@ -1,0 +1,11 @@
+[
+  {
+    "requestHeader": "GET /invoices/5001 HTTP/1.1\r\nHost: api.example.com\r\n"
+  },
+  {
+    "requestHeader": "GET /invoices/5002 HTTP/1.1\r\nHost: api.example.com\r\n"
+  },
+  {
+    "requestHeader": "PUT /invoices/5001 HTTP/1.1\r\nHost: api.example.com\r\n"
+  }
+]

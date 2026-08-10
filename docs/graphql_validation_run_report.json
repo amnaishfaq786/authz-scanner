@@ -1,0 +1,56 @@
+[
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "POST",
+    "path": "/graphql#getUser",
+    "attacking_identity": "user_b",
+    "victim_identity": "user_a",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "user.email",
+      "user.ssn"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "POST",
+    "path": "/graphql#getUser",
+    "attacking_identity": "user_a",
+    "victim_identity": "user_b",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "user.email",
+      "user.ssn"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "Medium",
+    "method": "POST",
+    "path": "/graphql#getInvoice",
+    "attacking_identity": "user_b",
+    "victim_identity": "user_a",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "Medium",
+    "method": "POST",
+    "path": "/graphql#getInvoice",
+    "attacking_identity": "user_a",
+    "victim_identity": "user_b",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [],
+    "baseline_status": 200,
+    "test_status": 200
+  }
+]

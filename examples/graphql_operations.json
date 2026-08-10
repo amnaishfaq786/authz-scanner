@@ -1,0 +1,12 @@
+[
+  {
+    "name": "getUser",
+    "query": "query getUser($userId: ID!) { user(id: $userId) { id email ssn } }",
+    "id_variables": ["userId"]
+  },
+  {
+    "name": "getInvoice",
+    "query": "query getInvoice($invoiceId: ID!) { invoice(id: $invoiceId) { id amount cardLast4 } }",
+    "id_variables": ["invoiceId"]
+  }
+]

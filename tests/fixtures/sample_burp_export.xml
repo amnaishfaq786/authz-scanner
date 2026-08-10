@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<items burpVersion="2023.1" exportTime="Thu Aug 06 03:00:00 UTC 2026">
+    <item>
+        <time>Thu Aug 06 03:00:00 UTC 2026</time>
+        <url><![CDATA[https://api.example.com/users/1001/profile]]></url>
+        <host ip="1.2.3.4">api.example.com</host>
+        <port>443</port>
+        <protocol>https</protocol>
+        <method><![CDATA[GET]]></method>
+        <path><![CDATA[/users/1001/profile]]></path>
+        <extension>null</extension>
+        <request base64="true"><![CDATA[R0VUIC91c2Vycy8xMDAxL3Byb2ZpbGUgSFRUUC8xLjE=]]></request>
+    </item>
+    <item>
+        <time>Thu Aug 06 03:00:05 UTC 2026</time>
+        <url><![CDATA[https://api.example.com/users/1002/profile]]></url>
+        <host ip="1.2.3.4">api.example.com</host>
+        <port>443</port>
+        <protocol>https</protocol>
+        <method><![CDATA[GET]]></method>
+        <path><![CDATA[/users/1002/profile]]></path>
+        <extension>null</extension>
+        <request base64="true"><![CDATA[R0VUIC91c2Vycy8xMDAyL3Byb2ZpbGUgSFRUUC8xLjE=]]></request>
+    </item>
+    <item>
+        <time>Thu Aug 06 03:00:10 UTC 2026</time>
+        <url><![CDATA[https://api.example.com/orders/9f1c2e3a-1234-5678-9abc-1234567890ab]]></url>
+        <host ip="1.2.3.4">api.example.com</host>
+        <port>443</port>
+        <protocol>https</protocol>
+        <method><![CDATA[DELETE]]></method>
+        <path><![CDATA[/orders/9f1c2e3a-1234-5678-9abc-1234567890ab]]></path>
+        <extension>null</extension>
+        <request base64="true"><![CDATA[REVMRVRFIC9vcmRlcnM=]]></request>
+    </item>
+</items>

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "user_a",
+    "role_rank": 1,
+    "headers": { "X-User": "user_a" },
+    "owned_object_ids": { "userId": "1001", "invoiceId": "5001" }
+  },
+  {
+    "name": "user_b",
+    "role_rank": 1,
+    "headers": { "X-User": "user_b" },
+    "owned_object_ids": { "userId": "1002", "invoiceId": "5002" }
+  }
+]

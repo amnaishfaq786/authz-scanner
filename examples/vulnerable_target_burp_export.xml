@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<items>
+<item><url><![CDATA[http://localhost:8888/users/1001/profile]]></url><method><![CDATA[GET]]></method></item>
+<item><url><![CDATA[http://localhost:8888/users/1002/profile]]></url><method><![CDATA[GET]]></method></item>
+<item><url><![CDATA[http://localhost:8888/invoices/5001]]></url><method><![CDATA[GET]]></method></item>
+<item><url><![CDATA[http://localhost:8888/invoices/5002]]></url><method><![CDATA[GET]]></method></item>
+</items>
