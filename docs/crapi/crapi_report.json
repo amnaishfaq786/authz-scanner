@@ -1,0 +1,30 @@
+[
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "GET",
+    "path": "/identity/api/v2/vehicle/eacf7040-ba8f-43b6-ada9-07572d7ebfef/location",
+    "attacking_identity": "victim",
+    "victim_identity": "attacker",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "email"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  },
+  {
+    "vuln_class": "Broken Object Level Authorization",
+    "severity": "High",
+    "method": "GET",
+    "path": "/identity/api/v2/vehicle/437fa886-41ef-4564-9ea7-27b69b193119/location",
+    "attacking_identity": "attacker",
+    "victim_identity": "victim",
+    "evidence": "Test identity received a 200 response sharing 100% of the owner's response structure",
+    "leaked_fields": [
+      "email"
+    ],
+    "baseline_status": 200,
+    "test_status": 200
+  }
+]
